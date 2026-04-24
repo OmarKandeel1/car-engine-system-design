@@ -31,6 +31,6 @@ public class GasEngine implements Engine {
 
     }
     public String getType() {
-        return "Hybrid Engine";
+        return "Gas Engine";
     }
 }

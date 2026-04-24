@@ -11,4 +11,10 @@ public class CarFactory {
         Engine engine = EngineFactory.createEngine(type_);
         return new Car(engine);
     }
+
+    public void replaceCarEngine(Car car, EngineType newType)
+    {
+        Engine newEngine = EngineFactory.createEngine(newType);
+        car.replaceEngine(newEngine);
+    }
 }
